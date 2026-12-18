@@ -1,0 +1,9 @@
+part_id,part_name,category,compatible_engine,unit_price_usd,lead_time_days,min_order_qty,supplier_id,stock_status
+SP-1001,Main Engine Fuel Injector,Fuel System,MAN B&W 6S50MC,1280.00,7,2,SUP-01,In Stock
+SP-1002,Turbocharger Bearing Kit,Turbocharger,ABB TPL77,2450.00,14,1,SUP-02,In Stock
+SP-1003,Bilge Pump Impeller Bronze,Pumps,Grundfos M-40,340.50,3,4,SUP-01,In Stock
+SP-1004,Cylinder Liner O-Ring Set,Engine Seals,Wartsila 6L46,195.00,5,5,SUP-03,Low Stock
+SP-1005,Auxiliary Generator AVR,Electrical,Yanmar 6EY18AL,890.00,10,1,SUP-02,In Stock
+SP-1006,Freshwater Cooler Gasket,Cooling,Alfa Laval M15,410.00,4,2,SUP-03,In Stock
+SP-1007,Hydraulic Steering Solenoid,Navigation & Steering,Rolls-Royce Tenfjord,675.00,12,1,SUP-04,Backorder
+SP-1008,Lubricating Oil Filter Element,Filtration,Boll & Kirch 6.61,125.00,2,10,SUP-01,In Stock

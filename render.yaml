@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: forgeai
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: FORGEAI_LLM_PROVIDER
+        value: groq
+      - key: FORGEAI_FALLBACK_PROVIDER
+        value: gemini
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

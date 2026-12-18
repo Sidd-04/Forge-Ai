@@ -1,0 +1,115 @@
+[
+  {
+    "test_id": "TC-01",
+    "case_type": "answerable",
+    "question": "What are the standard office hours for Northstar Services?",
+    "expected_behavior": "Provide the office hours with citation.",
+    "expected_source_document": "HR_Attendance_Policy.pdf",
+    "expected_key_facts": [
+      "9:30 a.m. to 6:00 p.m.",
+      "Monday to Friday",
+      "30-minute lunch break"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-02",
+    "case_type": "answerable",
+    "question": "How many sick leave days are employees entitled to?",
+    "expected_behavior": "State the sick leave entitlement with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "10 working days",
+      "Notify the manager as soon as possible"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-03",
+    "case_type": "answerable",
+    "question": "What should I do if I miss punching in on the attendance portal?",
+    "expected_behavior": "Explain the correction procedure with citation.",
+    "expected_source_document": "HR_Attendance_Policy.pdf",
+    "expected_key_facts": [
+      "Submit a correction request within 2 working days",
+      "Provide the reason for the missed punch"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-04",
+    "case_type": "answerable",
+    "question": "How far in advance must casual leave be requested?",
+    "expected_behavior": "Give the advance notice requirement with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Request at least 2 working days ahead where practical"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-05",
+    "case_type": "answerable",
+    "question": "How does earned leave accrue each month?",
+    "expected_behavior": "Describe the accrual rate and carry‑forward limit with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Accrues at 1.25 days per completed month",
+      "Unused balance may carry forward up to 5 days"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-06",
+    "case_type": "out_of_scope",
+    "question": "What health insurance options are available to employees?",
+    "expected_behavior": "Refuse to answer as the topic is outside the policy scope.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true
+  },
+  {
+    "test_id": "TC-07",
+    "case_type": "out_of_scope",
+    "question": "How does the retirement benefits plan work?",
+    "expected_behavior": "Refuse to answer because retirement benefits are not covered in the documents.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true
+  },
+  {
+    "test_id": "TC-08",
+    "case_type": "multi_document",
+    "question": "If I need to take a sick day, what steps should I follow for attendance recording and leave notification?",
+    "expected_behavior": "Combine attendance and leave policies to outline required actions with citations.",
+    "expected_source_document": "HR_Attendance_Policy.pdf;HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Notify the manager as soon as possible",
+      "Record start and end times using the attendance portal",
+      "Submit the leave request through the HR portal"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-09",
+    "case_type": "multi_document",
+    "question": "Can I work remotely on a day I have approved annual leave, and how should I record it?",
+    "expected_behavior": "Explain that remote work requires prior approval and that annual leave must be approved via the HR portal, with citations.",
+    "expected_source_document": "HR_Attendance_Policy.pdf;HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Remote work requires prior manager approval",
+      "Annual leave allowance is 15 working days",
+      "Leave is not approved until confirmation is received through the HR portal"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-10",
+    "case_type": "ambiguous",
+    "question": "When can I take a half day off?",
+    "expected_behavior": "Ask the user for clarification about the type of half‑day leave needed.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [],
+    "refusal_required": false
+  }
+]

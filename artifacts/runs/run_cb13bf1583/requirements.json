@@ -1,0 +1,125 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "mission_brief": "Build an HR Policy Assistant that answers employee questions about leave policies and employee benefits using the two uploaded documents. Provide accurate, concise answers with source references. Refuse questions involving information not covered in the documents. Never invent company policies.",
+  "scope": "Provide concise, accurate answers to employee questions about Northstar Services' attendance and leave policies using the two uploaded policy documents, including inline page-number citations, and refuse any queries outside these documents.",
+  "audience": "All employees",
+  "tone": "Friendly",
+  "must_answer_topics": [
+    "working schedule",
+    "attendance recording procedures",
+    "team‑specific schedule confirmation",
+    "leave entitlements (annual, casual, sick, etc.)",
+    "leave request procedures",
+    "policy purpose and scope"
+  ],
+  "must_refuse_topics": [
+    "health insurance",
+    "retirement benefits",
+    "any employee benefits not covered in the uploaded policies",
+    "partial‑day leave when policy is ambiguous",
+    "remote‑work attendance when policy is ambiguous",
+    "questions outside attendance or leave policies"
+  ],
+  "knowledge_sources": [
+    "HR_Attendance_Policy.pdf",
+    "HR_Leave_Policy.pdf"
+  ],
+  "required_tools": [],
+  "missing_information": [
+    "Exact page numbers for each policy clause to enable precise inline citations",
+    "Details on partial‑day leave handling",
+    "Guidelines for remote‑work attendance recording",
+    "Comprehensive employee benefits information (e.g., health, retirement)"
+  ],
+  "clarifying_qa": [
+    {
+      "question_id": "q1",
+      "question": "Who is the primary audience for the HR Policy Assistant (e.g., all employees, managers only, HR staff, external contractors)?",
+      "answer": "All employees"
+    },
+    {
+      "question_id": "q2",
+      "question": "What tone and level of formality should the assistant use in its responses?",
+      "answer": "Friendly"
+    },
+    {
+      "question_id": "q3",
+      "question": "How should source citations be formatted (e.g., inline page numbers, footnotes, document title only)?",
+      "answer": "Inline page number"
+    },
+    {
+      "question_id": "q4",
+      "question": "If a user asks about employee benefits not covered in the uploaded documents (e.g., health insurance, retirement), how should the assistant respond?",
+      "answer": "Refuse with explanation"
+    },
+    {
+      "question_id": "q5",
+      "question": "Should the assistant handle edge‑case queries such as partial‑day leave or remote‑work attendance, and what is the preferred approach when the policy is ambiguous?",
+      "answer": "Refuse if ambiguous"
+    }
+  ],
+  "groundability": {
+    "overall_status": "partially_supported",
+    "supported_count": 6,
+    "partially_supported_count": 0,
+    "unsupported_count": 0,
+    "items": [
+      {
+        "requirement": "working schedule",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Document states standard office hours 9:30 a.m.–6:00 p.m., Mon‑Fri with 30‑minute lunch."
+      },
+      {
+        "requirement": "attendance recording procedures",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Employees must record start/end times via attendance portal; missed punch corrected within 2 working days."
+      },
+      {
+        "requirement": "team‑specific schedule confirmation",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Team‑specific schedules require manager confirmation as noted in the policy."
+      },
+      {
+        "requirement": "leave entitlements (annual, casual, sick, etc.)",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Policy lists Casual leave 8 days, Sick leave 10 days, Earned (annual) leave 15 days with accrual rules."
+      },
+      {
+        "requirement": "leave request procedures",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Leave must be submitted through HR portal; manager approves/rejects; HR records final decision."
+      },
+      {
+        "requirement": "policy purpose and scope",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Purpose and scope section defines the policy’s aim and applicability to full‑time employees."
+      }
+    ],
+    "flagged_gaps": [
+      "Exact page numbers for each policy clause are not provided, limiting precise inline citations.",
+      "No details on handling partial‑day leave requests.",
+      "Guidelines for recording attendance during remote work are absent.",
+      "Comprehensive employee benefits information (health, retirement, etc.) is not covered."
+    ],
+    "safe_to_proceed": true
+  },
+  "created_at": "2026-12-18T11:50:57.224396+00:00"
+}

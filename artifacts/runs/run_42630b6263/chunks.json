@@ -1,0 +1,132 @@
+[
+  {
+    "chunk_id": "doc_ec817b3392_c0",
+    "doc_id": "doc_ec817b3392",
+    "filename": "Marine_Procurement_Guidelines.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 0,
+    "text": "[Page 1]\nBlueHarbor Marine — Procurement Guidelines\nFictional procurement procedure  Version 1.0  Demo use only\n1. Purpose\nThese guidelines describe a simple sample purchasing workflow for ship-spare parts.\n2. Approval limits\nOrder value (INR) Required approval\nUp to 25,000 Department manager\n25,001–100,000 Department manager and procurement lead\nAbove 100,000 Procurement lead and finance controller\n3. Supplier comparison\nWhere practical, compare at least two written quotations for purchases above INR 25,000. Compare unit price, delivery",
+    "metadata": {
+      "source": "Marine_Procurement_Guidelines.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "doc_ec817b3392_c1",
+    "doc_id": "doc_ec817b3392",
+    "filename": "Marine_Procurement_Guidelines.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 1,
+    "text": "estimate, warranty and specification match. Do not select solely on price if the part specification does not match.\n4. Purchase workflow\nIdentify the part using the catalogue part ID; verify description and quantity; check stock; obtain quotations if required;\nsecure approval; issue purchase order; record delivery and invoice.\n5. Cost calculation\nEstimated line total equals unit price multiplied by quantity. Taxes, freight, duties and discounts must only be included\nwhen supplied as explicit values.\n6. Safety and fitment",
+    "metadata": {
+      "source": "Marine_Procurement_Guidelines.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 1
+    }
+  },
+  {
+    "chunk_id": "doc_ec817b3392_c2",
+    "doc_id": "doc_ec817b3392",
+    "filename": "Marine_Procurement_Guidelines.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 2,
+    "text": "when supplied as explicit values.\n6. Safety and fitment\nThe catalogue is not an engineering approval. Confirm compatibility, OEM requirements and vessel-specific technical\nsuitability with a qualified marine engineer before ordering.\nDemo-data notice: This is a fictional sample document created for testing ForgeAI. It is not a real company policy, supplier offer, safety\ninstruction, or legal advice.",
+    "metadata": {
+      "source": "Marine_Procurement_Guidelines.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 2
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c0",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 0,
+    "text": "Row 1 | Part_ID: PMP-1001; Part_Name: Centrifugal Pump Impeller; Category: Pumps; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 18500; Stock_Quantity: 6; Lead_Time_Days: 5; Specification_Ref: BRZ-IM-100\nRow 2 | Part_ID: PMP-1002; Part_Name: Mechanical Seal Kit; Category: Pumps; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 7200; Stock_Quantity: 12; Lead_Time_Days: 3; Specification_Ref: MSK-220",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c1",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 1,
+    "text": "Row 2 | Part_ID: PMP-1002; Part_Name: Mechanical Seal Kit; Category: Pumps; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 7200; Stock_Quantity: 12; Lead_Time_Days: 3; Specification_Ref: MSK-220\nRow 3 | Part_ID: FLT-2001; Part_Name: Fuel Filter Element; Category: Filtration; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 1450; Stock_Quantity: 40; Lead_Time_Days: 2; Specification_Ref: FFE-45",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 1
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c2",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 2,
+    "text": "Row 3 | Part_ID: FLT-2001; Part_Name: Fuel Filter Element; Category: Filtration; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 1450; Stock_Quantity: 40; Lead_Time_Days: 2; Specification_Ref: FFE-45\nRow 4 | Part_ID: FLT-2002; Part_Name: Lube Oil Filter; Category: Filtration; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 980; Stock_Quantity: 25; Lead_Time_Days: 2; Specification_Ref: LOF-18",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 2
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c3",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 3,
+    "text": "Row 4 | Part_ID: FLT-2002; Part_Name: Lube Oil Filter; Category: Filtration; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 980; Stock_Quantity: 25; Lead_Time_Days: 2; Specification_Ref: LOF-18\nRow 5 | Part_ID: ENG-3001; Part_Name: Gasket Set — Auxiliary Engine; Category: Engine Room; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 11200; Stock_Quantity: 4; Lead_Time_Days: 7; Specification_Ref: GS-AE-9",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 3
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c4",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 4,
+    "text": "Row 5 | Part_ID: ENG-3001; Part_Name: Gasket Set — Auxiliary Engine; Category: Engine Room; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 11200; Stock_Quantity: 4; Lead_Time_Days: 7; Specification_Ref: GS-AE-9\nRow 6 | Part_ID: ENG-3002; Part_Name: V-Belt Set; Category: Engine Room; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 2650; Stock_Quantity: 18; Lead_Time_Days: 3; Specification_Ref: VB-SET-4",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 4
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c5",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 5,
+    "text": "Row 6 | Part_ID: ENG-3002; Part_Name: V-Belt Set; Category: Engine Room; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 2650; Stock_Quantity: 18; Lead_Time_Days: 3; Specification_Ref: VB-SET-4\nRow 7 | Part_ID: VAL-4001; Part_Name: Bronze Gate Valve 25mm; Category: Valves; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 3900; Stock_Quantity: 9; Lead_Time_Days: 6; Specification_Ref: BGV-25",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 5
+    }
+  },
+  {
+    "chunk_id": "doc_e3e0100119_c6",
+    "doc_id": "doc_e3e0100119",
+    "filename": "Spare_Parts_Catalogue.csv",
+    "file_type": ".csv",
+    "chunk_index": 6,
+    "text": "Row 7 | Part_ID: VAL-4001; Part_Name: Bronze Gate Valve 25mm; Category: Valves; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 3900; Stock_Quantity: 9; Lead_Time_Days: 6; Specification_Ref: BGV-25\nRow 8 | Part_ID: VAL-4002; Part_Name: Valve Repair Packing Kit; Category: Valves; Supplier: BlueHarbor Marine Supply; Unit_Price_INR: 1250; Stock_Quantity: 15; Lead_Time_Days: 4; Specification_Ref: VRP-12",
+    "metadata": {
+      "source": "Spare_Parts_Catalogue.csv",
+      "file_type": ".csv",
+      "chunk_index": 6
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "chunk_id": "doc_4e626c6be7_c0",
+    "doc_id": "doc_4e626c6be7",
+    "filename": "HR_Attendance_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 0,
+    "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nEmployees must record start and end times using the company attendance portal. If a punch is missed, submit a\ncorrection request within 2 working days with the reason.\n3. Late arrival and absence",
+    "metadata": {
+      "source": "HR_Attendance_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "doc_4e626c6be7_c1",
+    "doc_id": "doc_4e626c6be7",
+    "filename": "HR_Attendance_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 1,
+    "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote work requires prior manager approval. Employees must remain reachable during agreed working hours.\n5. Escalation\nRepeated attendance issues are reviewed by the manager and HR. This sample does not specify disciplinary penalties.",
+    "metadata": {
+      "source": "HR_Attendance_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 1
+    }
+  },
+  {
+    "chunk_id": "doc_4e626c6be7_c2",
+    "doc_id": "doc_4e626c6be7",
+    "filename": "HR_Attendance_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 2,
+    "text": "Demo-data notice: This is a fictional sample document created for testing ForgeAI. It is not a real company policy, supplier offer, safety\ninstruction, or legal advice.",
+    "metadata": {
+      "source": "HR_Attendance_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 2
+    }
+  },
+  {
+    "chunk_id": "doc_a1f499ef16_c0",
+    "doc_id": "doc_a1f499ef16",
+    "filename": "HR_Leave_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 0,
+    "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance Key rule\nCasual leave 8 working days Request at least 2 working days ahead\nwhere practical.\nSick leave 10 working days Notify the manager as soon as possible;\ndocumentation may be requested for\nabsences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed",
+    "metadata": {
+      "source": "HR_Leave_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "doc_a1f499ef16_c1",
+    "doc_id": "doc_a1f499ef16",
+    "filename": "HR_Leave_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 1,
+    "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Leave is not approved until confirmation is received.\n4. Questions outside this policy\nThis document does not define parental leave, statutory leave, or country-specific legal entitlements. The assistant must\nnot infer those rules.",
+    "metadata": {
+      "source": "HR_Leave_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 1
+    }
+  },
+  {
+    "chunk_id": "doc_a1f499ef16_c2",
+    "doc_id": "doc_a1f499ef16",
+    "filename": "HR_Leave_Policy.pdf",
+    "file_type": ".pdf",
+    "chunk_index": 2,
+    "text": "not infer those rules.\nDemo-data notice: This is a fictional sample document created for testing ForgeAI. It is not a real company policy, supplier offer, safety\ninstruction, or legal advice.",
+    "metadata": {
+      "source": "HR_Leave_Policy.pdf",
+      "file_type": ".pdf",
+      "chunk_index": 2
+    }
+  }
+]

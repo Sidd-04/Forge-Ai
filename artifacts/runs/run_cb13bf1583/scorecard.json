@@ -1,0 +1,19 @@
+{
+  "run_id": "run_cb13bf1583",
+  "iteration": 3,
+  "total_cases": 10,
+  "passed_cases": 5,
+  "failed_cases": 5,
+  "overall_score": 0.5483,
+  "groundedness": 0.4417,
+  "factual_correctness": 0.545,
+  "citation_accuracy": 0.6,
+  "refusal_accuracy": 0.7,
+  "failure_breakdown": {
+    "retrieval_miss": 0,
+    "prompt_defect": 0,
+    "hallucination": 3,
+    "wrong_refusal": 2
+  },
+  "timestamp": "2026-12-18T11:59:00.919763+00:00"
+}

@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node / obsolete lockups
+frontend/node_modules/
+frontend/.vite/
+node_modules/
+
+# Transient local DB & uploads (keep demo run artifacts in artifacts/runs/)
+artifacts/forgeai.db*
+artifacts/uploads/
+artifacts/runs/eval_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

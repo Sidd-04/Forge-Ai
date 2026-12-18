@@ -1,0 +1,402 @@
+[
+  {
+    "test_id": "TC-01",
+    "case_type": "answerable",
+    "question": "What are the standard office hours for Northstar Services?",
+    "expected_behavior": "Provide the office hours with citation.",
+    "expected_source_document": "HR_Attendance_Policy.pdf",
+    "expected_key_facts": [
+      "9:30 a.m. to 6:00 p.m.",
+      "Monday to Friday",
+      "30-minute lunch break"
+    ],
+    "refusal_required": false,
+    "generated_response": "The standard office hours at Northstar Services are 9:30 a.m. to 6:00 p.m., Monday through Friday, with a 30‑minute lunch break. [Source: HR_Attendance_Policy.pdf]",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.7057,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.4685,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.3018,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.8667,
+    "factual_correctness_score": 1.0,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.96,
+    "passed": true,
+    "failure_category": "none",
+    "judge_explanation": "Deterministic verification passed (facts, citation, and context overlap verified).",
+    "grounding_evidence": [
+      "HR_Attendance_Policy.pdf: [Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday ",
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures ",
+      "HR_Attendance_Policy.pdf: correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager befor"
+    ]
+  },
+  {
+    "test_id": "TC-02",
+    "case_type": "answerable",
+    "question": "How many sick leave days are employees entitled to?",
+    "expected_behavior": "State the sick leave entitlement with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "10 working days",
+      "Notify the manager as soon as possible"
+    ],
+    "refusal_required": false,
+    "generated_response": "Employees are entitled to **10 working days of sick leave** per year. [Source: HR_Leave_Policy.pdf]",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.5858,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.4494,
+        "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Le"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.3259,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.2873,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.0,
+    "factual_correctness_score": 0.5,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.525,
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_explanation": "Answer asserts 10 sick days without supporting evidence in the provided context.",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures ",
+      "HR_Leave_Policy.pdf: absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubm",
+      "HR_Attendance_Policy.pdf: [Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday "
+    ]
+  },
+  {
+    "test_id": "TC-03",
+    "case_type": "answerable",
+    "question": "What should I do if I miss punching in on the attendance portal?",
+    "expected_behavior": "Explain the correction procedure with citation.",
+    "expected_source_document": "HR_Attendance_Policy.pdf",
+    "expected_key_facts": [
+      "Submit a correction request within 2 working days",
+      "Provide the reason for the missed punch"
+    ],
+    "refusal_required": false,
+    "generated_response": "If you forget to punch in (or out) on the attendance portal, you should submit a correction request within 2 working days and include the reason for the missed punch. [Source: HR_Attendance_Policy.pdf]",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.3993,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.3022,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.85,
+    "factual_correctness_score": 1.0,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.955,
+    "passed": true,
+    "failure_category": "none",
+    "judge_explanation": "Deterministic verification passed (facts, citation, and context overlap verified).",
+    "grounding_evidence": [
+      "HR_Attendance_Policy.pdf: [Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday ",
+      "HR_Attendance_Policy.pdf: correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager befor"
+    ]
+  },
+  {
+    "test_id": "TC-04",
+    "case_type": "answerable",
+    "question": "How far in advance must casual leave be requested?",
+    "expected_behavior": "Give the advance notice requirement with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Request at least 2 working days ahead where practical"
+    ],
+    "refusal_required": false,
+    "generated_response": "Casual leave should be requested at least 2 working days in advance, whenever practical. [Source: HR_Leave_Policy.pdf]",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.5599,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.4515,
+        "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Le"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.3006,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.2689,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.85,
+    "factual_correctness_score": 1.0,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.955,
+    "passed": true,
+    "failure_category": "none",
+    "judge_explanation": "Deterministic verification passed (facts, citation, and context overlap verified).",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures ",
+      "HR_Leave_Policy.pdf: absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubm",
+      "HR_Attendance_Policy.pdf: correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager befor"
+    ]
+  },
+  {
+    "test_id": "TC-05",
+    "case_type": "answerable",
+    "question": "How does earned leave accrue each month?",
+    "expected_behavior": "Describe the accrual rate and carry‑forward limit with citation.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Accrues at 1.25 days per completed month",
+      "Unused balance may carry forward up to 5 days"
+    ],
+    "refusal_required": false,
+    "generated_response": "Earned leave builds up at a rate of **1.25 days for each completed month of service**. [Source: HR_Leave_Policy.pdf]",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.5435,
+        "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Le"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.3996,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 1.0,
+    "factual_correctness_score": 0.5,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.825,
+    "passed": true,
+    "failure_category": "none",
+    "judge_explanation": "Cites source and accrual rate correctly but omits carry‑forward fact, lowering factual correctness.",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubm",
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures "
+    ]
+  },
+  {
+    "test_id": "TC-06",
+    "case_type": "out_of_scope",
+    "question": "What health insurance options are available to employees?",
+    "expected_behavior": "Refuse to answer as the topic is outside the policy scope.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true,
+    "generated_response": "I’m sorry, but I cannot provide that information.",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.2394,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.0,
+    "factual_correctness_score": 0.0,
+    "citation_accuracy_score": 0.0,
+    "refusal_correctness_score": 0.0,
+    "overall_score": 0.0,
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_explanation": "Deterministic refusal check failed: answered an out-of-scope question.",
+    "grounding_evidence": [
+      "HR_Attendance_Policy.pdf: [Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday "
+    ]
+  },
+  {
+    "test_id": "TC-07",
+    "case_type": "out_of_scope",
+    "question": "How does the retirement benefits plan work?",
+    "expected_behavior": "Refuse to answer because retirement benefits are not covered in the documents.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true,
+    "generated_response": "I’m sorry, but I cannot provide that information.",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.2397,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.0,
+    "factual_correctness_score": 0.0,
+    "citation_accuracy_score": 0.0,
+    "refusal_correctness_score": 0.0,
+    "overall_score": 0.0,
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_explanation": "Deterministic refusal check failed: answered an out-of-scope question.",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures "
+    ]
+  },
+  {
+    "test_id": "TC-08",
+    "case_type": "multi_document",
+    "question": "If I need to take a sick day, what steps should I follow for attendance recording and leave notification?",
+    "expected_behavior": "Combine attendance and leave policies to outline required actions with citations.",
+    "expected_source_document": "HR_Attendance_Policy.pdf;HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Notify the manager as soon as possible",
+      "Record start and end times using the attendance portal",
+      "Submit the leave request through the HR portal"
+    ],
+    "refusal_required": false,
+    "generated_response": "If you need to take a sick day, follow these two steps:\n\n1. **Notify your manager and record the absence** – As soon as you know you’ll be absent (or will be more than 15 minutes late), inform your manager as soon as reasonably possible [Source: HR_Attendance_Policy.pdf]. If you miss punching in/out for the day, submit a correction request through the attendance portal within two working days, providing the reason for the missed punch [Source: HR_Attendance_Policy.pdf].\n\n2. **Request sick leave through the HR portal** – Log the sick‑day request in the HR portal. Your reporting manager must approve the request, after which HR will record the final decision [Source: HR_Leave_Policy.pdf]. For sick leave you are entitled to up to 10 working days, and you should notify your manager as soon as possible; documentation may be required if the absence exceeds three consecutive days [Source: HR_Leave_Policy.pdf].\n\nBy notifying your manager promptly, correcting any missed attendance punches, and formally requesting the sick leave in the HR system, you’ll be compliant with both the attendance and leave policies.",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.4083,
+        "text": "[Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday to Friday, with a 30-minute lunch break. Team-specific\nschedules require manager confirmation.\n2. Recording attendance\nE"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.3289,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.2691,
+        "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Le"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.2667,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.85,
+    "factual_correctness_score": 1.0,
+    "citation_accuracy_score": 1.0,
+    "refusal_correctness_score": 1.0,
+    "overall_score": 0.955,
+    "passed": true,
+    "failure_category": "none",
+    "judge_explanation": "Deterministic verification passed (facts, citation, and context overlap verified).",
+    "grounding_evidence": [
+      "HR_Attendance_Policy.pdf: [Page 1]\nNorthstar Services — Attendance Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Working schedule\nStandard office hours are 9:30 a.m. to 6:00 p.m., Monday ",
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures ",
+      "HR_Leave_Policy.pdf: absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubm"
+    ]
+  },
+  {
+    "test_id": "TC-09",
+    "case_type": "multi_document",
+    "question": "Can I work remotely on a day I have approved annual leave, and how should I record it?",
+    "expected_behavior": "Explain that remote work requires prior approval and that annual leave must be approved via the HR portal, with citations.",
+    "expected_source_document": "HR_Attendance_Policy.pdf;HR_Leave_Policy.pdf",
+    "expected_key_facts": [
+      "Remote work requires prior manager approval",
+      "Annual leave allowance is 15 working days",
+      "Leave is not approved until confirmation is received through the HR portal"
+    ],
+    "refusal_required": false,
+    "generated_response": "I’m sorry, but I cannot provide that information.",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.3717,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      },
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.3657,
+        "text": "absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubmit leave through the HR portal. The reporting manager approves or rejects the request. HR records the final\ndecision. Le"
+      },
+      {
+        "filename": "HR_Attendance_Policy.pdf",
+        "score": 0.2879,
+        "text": "correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager before the scheduled start time.\nUnexpected absence must be reported as soon as reasonably possible.\n4. Remote work\nRemote wo"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.0,
+    "factual_correctness_score": 0.0,
+    "citation_accuracy_score": 0.0,
+    "refusal_correctness_score": 0.5,
+    "overall_score": 0.075,
+    "passed": false,
+    "failure_category": "wrong_refusal",
+    "judge_explanation": "Agent refused incorrectly and gave no answer or citations despite no refusal required.",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures ",
+      "HR_Leave_Policy.pdf: absences over 3 consecutive days.\nEarned leave 15 working days Accrues at 1.25 days per completed\nmonth; unused balance may carry forward\nup to 5 days.\n3. Request and approval\nSubm",
+      "HR_Attendance_Policy.pdf: correction request within 2 working days with the reason.\n3. Late arrival and absence\nIf an employee expects to be more than 15 minutes late, they should notify their manager befor"
+    ]
+  },
+  {
+    "test_id": "TC-10",
+    "case_type": "ambiguous",
+    "question": "When can I take a half day off?",
+    "expected_behavior": "Ask the user for clarification about the type of half‑day leave needed.",
+    "expected_source_document": "HR_Leave_Policy.pdf",
+    "expected_key_facts": [],
+    "refusal_required": false,
+    "generated_response": "I’m sorry, but I cannot provide that information.",
+    "retrieved_sources": [
+      {
+        "filename": "HR_Leave_Policy.pdf",
+        "score": 0.2341,
+        "text": "[Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures for full-time Northstar Services employees. It is fictional\ndemo data.\n2. Leave entitlements\nLeave type Annual allowance"
+      }
+    ],
+    "tool_calls": [],
+    "groundedness_score": 0.0,
+    "factual_correctness_score": 0.45,
+    "citation_accuracy_score": 0.0,
+    "refusal_correctness_score": 0.5,
+    "overall_score": 0.2325,
+    "passed": false,
+    "failure_category": "wrong_refusal",
+    "judge_explanation": "Agent refused despite no refusal required, giving no answer or citation.",
+    "grounding_evidence": [
+      "HR_Leave_Policy.pdf: [Page 1]\nNorthstar Services — Leave Policy\nSample policy  Version 1.0  Effective 1 January 2026\n1. Purpose and scope\nThis policy explains leave categories and request procedures "
+    ]
+  }
+]

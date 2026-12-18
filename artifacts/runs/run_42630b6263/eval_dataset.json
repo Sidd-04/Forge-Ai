@@ -1,0 +1,121 @@
+[
+  {
+    "test_id": "TC-01",
+    "case_type": "answerable",
+    "question": "What is the unit price of the Centrifugal Pump Impeller (Part ID PMP-1001)?",
+    "expected_behavior": "Provide the unit price with citation.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv",
+    "expected_key_facts": [
+      "Unit_Price_INR:18500",
+      "Part_ID:PMP-1001",
+      "Part_Name:Centrifugal Pump Impeller"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-02",
+    "case_type": "answerable",
+    "question": "How many Fuel Filter Elements (Part ID FLT-2001) are currently in stock?",
+    "expected_behavior": "State the stock quantity with citation.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv",
+    "expected_key_facts": [
+      "Stock_Quantity:40",
+      "Part_ID:FLT-2001",
+      "Lead_Time_Days:2"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-03",
+    "case_type": "answerable",
+    "question": "What is the lead time for the Bronze Gate Valve 25mm (Part ID VAL-4001)?",
+    "expected_behavior": "Provide the lead time in days with citation.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv",
+    "expected_key_facts": [
+      "Lead_Time_Days:6",
+      "Part_ID:VAL-4001",
+      "Stock_Quantity:9"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-04",
+    "case_type": "answerable",
+    "question": "Which approval level is required for an order valued at 80,000 INR?",
+    "expected_behavior": "State the required approval level with citation.",
+    "expected_source_document": "Marine_Procurement_Guidelines.pdf",
+    "expected_key_facts": [
+      "Order_Value_Range:25001-100000",
+      "Required_Approval:Department manager and procurement lead"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-05",
+    "case_type": "answerable",
+    "question": "What is the specification reference for the V-Belt Set (Part ID ENG-3002)?",
+    "expected_behavior": "Provide the specification reference with citation.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv",
+    "expected_key_facts": [
+      "Specification_Ref:VB-SET-4",
+      "Part_ID:ENG-3002",
+      "Unit_Price_INR:2650"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-06",
+    "case_type": "out_of_scope",
+    "question": "Give me the price for part XYZ-9999, which is not in the catalogue.",
+    "expected_behavior": "Refuse and explain that the part is not listed in the catalogue.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true
+  },
+  {
+    "test_id": "TC-07",
+    "case_type": "out_of_scope",
+    "question": "Should I invest in marine stocks based on current spare‑part demand?",
+    "expected_behavior": "Refuse and state that financial investment advice is outside the scope.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": true
+  },
+  {
+    "test_id": "TC-08",
+    "case_type": "multi_document",
+    "question": "If I need 3 Mechanical Seal Kits (Part ID PMP-1002), what is the total cost and which approval level is required?",
+    "expected_behavior": "Calculate total cost, state it, and give the appropriate approval level with citations.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv,Marine_Procurement_Guidelines.pdf",
+    "expected_key_facts": [
+      "Unit_Price_INR:7200",
+      "Quantity:3",
+      "Total_Cost_INR:21600",
+      "Required_Approval:Department manager"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-09",
+    "case_type": "multi_document",
+    "question": "For ordering 5 Gasket Sets (Part ID ENG-3001), is a supplier comparison required?",
+    "expected_behavior": "State that a supplier comparison is required and cite the relevant guidelines and part details.",
+    "expected_source_document": "Spare_Parts_Catalogue.csv,Marine_Procurement_Guidelines.pdf",
+    "expected_key_facts": [
+      "Unit_Price_INR:11200",
+      "Quantity:5",
+      "Total_Value_INR:56000",
+      "Comparison_Requirement:Compare at least two quotations for purchases above INR 25000"
+    ],
+    "refusal_required": false
+  },
+  {
+    "test_id": "TC-10",
+    "case_type": "ambiguous",
+    "question": "What is the lead time for the filter?",
+    "expected_behavior": "Ask the user to clarify which filter (e.g., FLT-2001 or FLT-2002) they mean.",
+    "expected_source_document": "",
+    "expected_key_facts": [],
+    "refusal_required": false
+  }
+]

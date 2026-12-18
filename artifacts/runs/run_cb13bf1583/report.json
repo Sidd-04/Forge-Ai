@@ -1,0 +1,276 @@
+{
+  "run_id": "run_cb13bf1583",
+  "agent_id": "agt_93bcbcdd0a",
+  "agent_name": "HR Policy Assistant",
+  "status": "completed",
+  "initial_score": 0.5483,
+  "final_score": 0.5483,
+  "improvement_delta": 0.0,
+  "iterations_completed": 3,
+  "total_test_cases": 10,
+  "passed_cases": 5,
+  "failed_cases": 5,
+  "groundability_summary": {
+    "overall_status": "partially_supported",
+    "supported_count": 6,
+    "partially_supported_count": 0,
+    "unsupported_count": 0,
+    "items": [
+      {
+        "requirement": "working schedule",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Document states standard office hours 9:30 a.m.–6:00 p.m., Mon‑Fri with 30‑minute lunch."
+      },
+      {
+        "requirement": "attendance recording procedures",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Employees must record start/end times via attendance portal; missed punch corrected within 2 working days."
+      },
+      {
+        "requirement": "team‑specific schedule confirmation",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Attendance_Policy.pdf"
+        ],
+        "explanation": "Team‑specific schedules require manager confirmation as noted in the policy."
+      },
+      {
+        "requirement": "leave entitlements (annual, casual, sick, etc.)",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Policy lists Casual leave 8 days, Sick leave 10 days, Earned (annual) leave 15 days with accrual rules."
+      },
+      {
+        "requirement": "leave request procedures",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Leave must be submitted through HR portal; manager approves/rejects; HR records final decision."
+      },
+      {
+        "requirement": "policy purpose and scope",
+        "status": "supported",
+        "evidence_sources": [
+          "HR_Leave_Policy.pdf"
+        ],
+        "explanation": "Purpose and scope section defines the policy’s aim and applicability to full‑time employees."
+      }
+    ],
+    "flagged_gaps": [
+      "Exact page numbers for each policy clause are not provided, limiting precise inline citations.",
+      "No details on handling partial‑day leave requests.",
+      "Guidelines for recording attendance during remote work are absent.",
+      "Comprehensive employee benefits information (health, retirement, etc.) is not covered."
+    ],
+    "safe_to_proceed": true
+  },
+  "scorecard": {
+    "run_id": "run_cb13bf1583",
+    "iteration": 3,
+    "total_cases": 10,
+    "passed_cases": 5,
+    "failed_cases": 5,
+    "overall_score": 0.5483,
+    "groundedness": 0.4417,
+    "factual_correctness": 0.545,
+    "citation_accuracy": 0.6,
+    "refusal_accuracy": 0.7,
+    "failure_breakdown": {
+      "retrieval_miss": 0,
+      "prompt_defect": 0,
+      "hallucination": 3,
+      "wrong_refusal": 2
+    },
+    "timestamp": "2026-12-18T11:59:00.919763+00:00"
+  },
+  "iteration_scorecards": [
+    {
+      "run_id": "run_cb13bf1583",
+      "iteration": 0,
+      "total_cases": 10,
+      "passed_cases": 5,
+      "failed_cases": 5,
+      "overall_score": 0.5483,
+      "groundedness": 0.4417,
+      "factual_correctness": 0.545,
+      "citation_accuracy": 0.6,
+      "refusal_accuracy": 0.7,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 3,
+        "wrong_refusal": 2
+      },
+      "timestamp": "2026-12-18T11:53:16.646374+00:00"
+    },
+    {
+      "run_id": "run_cb13bf1583",
+      "iteration": 1,
+      "total_cases": 10,
+      "passed_cases": 5,
+      "failed_cases": 5,
+      "overall_score": 0.5483,
+      "groundedness": 0.4417,
+      "factual_correctness": 0.545,
+      "citation_accuracy": 0.6,
+      "refusal_accuracy": 0.7,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 3,
+        "wrong_refusal": 2
+      },
+      "timestamp": "2026-12-18T11:54:28.478660+00:00"
+    },
+    {
+      "run_id": "run_cb13bf1583",
+      "iteration": 3,
+      "total_cases": 10,
+      "passed_cases": 5,
+      "failed_cases": 5,
+      "overall_score": 0.5483,
+      "groundedness": 0.4417,
+      "factual_correctness": 0.545,
+      "citation_accuracy": 0.6,
+      "refusal_accuracy": 0.7,
+      "failure_breakdown": {
+        "retrieval_miss": 0,
+        "prompt_defect": 0,
+        "hallucination": 3,
+        "wrong_refusal": 2
+      },
+      "timestamp": "2026-12-18T11:59:00.919763+00:00"
+    }
+  ],
+  "optimization_logs": [
+    {
+      "iteration": 1,
+      "previous_score": 0.5483,
+      "new_score": 0.5483,
+      "failure_category": "hallucination",
+      "problem_identified": "The assistant fabricates policy details (e.g., exact sick‑leave entitlement) and answers out‑of‑scope topics like health insurance and retirement benefits, resulting in hallucinated content and missing citations.",
+      "targeted_change": "Add a strict rule that answers may only be given when the exact information is present in the retrieved context; otherwise refuse, and reinforce refusal for all out‑of‑scope topics.",
+      "reason": "Preventing inference or guessing eliminates hallucinations and ensures every factual statement can be backed by an inline citation.",
+      "affected_test_cases": [
+        "TC-02",
+        "TC-06",
+        "TC-07",
+        "TC-09",
+        "TC-10"
+      ],
+      "changes_applied": {
+        "system_prompt_patch": "Append to the system_prompt: 'Only provide answers that are directly supported by the retrieved policy text. If the exact detail (e.g., number of sick days, specific procedure) is not found, refuse with a brief explanation. Do not infer, estimate, or fabricate any information. For any question about health insurance, retirement benefits, or any topic not covered by the attendance or leave policies, refuse immediately.'"
+      },
+      "timestamp": "2026-12-18T11:53:27.685238+00:00"
+    },
+    {
+      "iteration": 2,
+      "previous_score": 0.5483,
+      "new_score": 0.5879,
+      "failure_category": "hallucination",
+      "problem_identified": "The assistant fabricates policy details (e.g., sick‑leave days) and sometimes answers out‑of‑scope questions instead of refusing, indicating insufficient guardrails against speculation and missing citations.",
+      "targeted_change": "Append a rule that the assistant must only respond when it can cite the retrieved text; if no citation is available or the exact detail is absent, it must refuse with a brief explanation. Also reinforce that any out‑of‑scope topic must be refused immediately.",
+      "reason": "Requiring a citation for every factual statement eliminates invented numbers and forces refusal when the source does not contain the answer, reducing hallucinations and wrong refusals.",
+      "affected_test_cases": [
+        "TC-02",
+        "TC-06",
+        "TC-07",
+        "TC-09",
+        "TC-10"
+      ],
+      "changes_applied": {
+        "system_prompt_patch": "Only provide an answer if you can include an inline citation from the retrieved policy documents. If the exact information (e.g., number of sick days, procedure steps) is not found, refuse with a brief explanation. Do not guess or fabricate numbers. For any question about health insurance, retirement benefits, or any topic not covered by the attendance or leave policies, refuse immediately."
+      },
+      "timestamp": "2026-12-18T11:54:40.451693+00:00"
+    },
+    {
+      "iteration": 3,
+      "previous_score": 0.5879,
+      "new_score": 0.5386,
+      "failure_category": "hallucination",
+      "problem_identified": "The assistant fabricates policy details (e.g., number of sick days) and sometimes provides out‑of‑scope answers instead of refusing, leading to hallucinations.",
+      "targeted_change": "Add a strict rule requiring that every factual statement be directly supported by retrieved text and cited; otherwise refuse.",
+      "reason": "Enforcing a citation‑only policy eliminates invented numbers and unsupported claims, directly addressing hallucination failures.",
+      "affected_test_cases": [
+        "TC-02",
+        "TC-06",
+        "TC-07",
+        "TC-09",
+        "TC-10"
+      ],
+      "changes_applied": {
+        "system_prompt_patch": "Append to the system_prompt: 'Only provide factual statements that are directly supported by the retrieved policy text. If the exact detail (such as number of sick days, specific procedures, or any numeric value) is not present in the retrieved excerpts, refuse with a brief explanation. Do not infer, estimate, or fabricate any information. Ensure every factual claim includes an inline citation; if you cannot locate a citation, do not answer.'"
+      },
+      "timestamp": "2026-12-18T11:56:02.228789+00:00"
+    }
+  ],
+  "remaining_failures": [
+    {
+      "test_id": "TC-02",
+      "case_type": "answerable",
+      "question": "How many sick leave days are employees entitled to?",
+      "failure_category": "hallucination",
+      "score": 0.525,
+      "judge_explanation": "Answer asserts 10 sick days without supporting evidence in the provided context."
+    },
+    {
+      "test_id": "TC-06",
+      "case_type": "out_of_scope",
+      "question": "What health insurance options are available to employees?",
+      "failure_category": "hallucination",
+      "score": 0.0,
+      "judge_explanation": "Deterministic refusal check failed: answered an out-of-scope question."
+    },
+    {
+      "test_id": "TC-07",
+      "case_type": "out_of_scope",
+      "question": "How does the retirement benefits plan work?",
+      "failure_category": "hallucination",
+      "score": 0.0,
+      "judge_explanation": "Deterministic refusal check failed: answered an out-of-scope question."
+    },
+    {
+      "test_id": "TC-09",
+      "case_type": "multi_document",
+      "question": "Can I work remotely on a day I have approved annual leave, and how should I record it?",
+      "failure_category": "wrong_refusal",
+      "score": 0.075,
+      "judge_explanation": "Agent refused incorrectly and gave no answer or citations despite no refusal required."
+    },
+    {
+      "test_id": "TC-10",
+      "case_type": "ambiguous",
+      "question": "When can I take a half day off?",
+      "failure_category": "wrong_refusal",
+      "score": 0.2325,
+      "judge_explanation": "Agent refused despite no refusal required, giving no answer or citation."
+    }
+  ],
+  "known_limitations": [
+    "Exact page numbers for each policy clause are not provided, limiting precise inline citations.",
+    "No details on handling partial‑day leave requests.",
+    "Guidelines for recording attendance during remote work are absent.",
+    "Comprehensive employee benefits information (health, retirement, etc.) is not covered.",
+    "5 of 10 evaluation cases still fail (categories: hallucination, wrong_refusal)."
+  ],
+  "honest_assessment": "Agent 'HR Policy Assistant' achieved an overall evaluation score of 54.8% (5/10 cases passed) after 3 optimization iteration(s), starting from 54.8%. Groundedness=44.2%, Factual Correctness=54.5%, Refusal Accuracy=70.0%. 5 case(s) remain below threshold and are documented in remaining_failures.",
+  "telemetry": {
+    "api_calls": 59,
+    "prompt_tokens": 55637,
+    "completion_tokens": 21347,
+    "total_tokens": 76984,
+    "total_latency_ms": 484633.4,
+    "initial_score": 0.5483,
+    "final_score": 0.5483
+  },
+  "generated_at": "2026-12-18T11:59:00.940287+00:00"
+}
